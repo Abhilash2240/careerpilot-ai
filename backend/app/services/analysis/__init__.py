@@ -1,0 +1,1 @@
+from app.services.analysis.job_analyzer import JobAnalyzer

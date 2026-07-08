@@ -1,0 +1,64 @@
+{
+    "personal": {
+        "name": "Abhilash",
+        "experience": "Fresher"
+    },
+
+    "career": {
+
+        "roles": [
+            "Software Engineer",
+            "Backend Engineer",
+            "Full Stack Engineer",
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Python Developer"
+        ],
+
+        "locations": [
+            "Hyderabad",
+            "Bangalore",
+            "Pune",
+            "Chennai",
+            "Noida",
+            "Gurgaon"
+        ],
+
+        "country": "India",
+
+        "job_types": [
+            "Internship",
+            "Full Time"
+        ],
+
+        "minimum_ctc": 800000,
+
+        "minimum_stipend": 10000
+    },
+
+    "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "React",
+        "FastAPI",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "SQL",
+        "Docker",
+        "Git",
+        "Machine Learning",
+        "Artificial Intelligence"
+    ],
+
+    "avoid_roles": [
+        "QA",
+        "Manual Testing",
+        "Sales",
+        "Marketing",
+        "Support",
+        "BPO",
+        "Customer Service"
+    ]
+}
