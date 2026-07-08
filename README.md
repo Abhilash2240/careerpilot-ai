@@ -1,8 +1,17 @@
-# careerpilot-ai
+# CareerPilot AI
 
-Minimal scaffold for the CareerPilot AI project.
+CareerPilot AI is an autonomous career assistant platform that discovers jobs, filters them, analyzes them with AI, recommends strong matches, and exposes a simple dashboard for monitoring progress.
 
-Repository layout:
+## Current backend capabilities
+- Job discovery and filtering workflow
+- AI-assisted job analysis through the analysis service
+- Recommendation ranking for APPLY/MAYBE/SKIP outcomes
+- Dashboard summary endpoint for jobs, analyses, recommended roles, companies, and missing skills
+- Resume tailoring service for ATS-oriented, role-specific resume output
+- Cover-letter generation service for personalized applications
+- Application tracking summary for monitoring pending review and progress
+
+## Repository layout
 
 ```
 careerpilot-ai/
@@ -18,9 +27,14 @@ careerpilot-ai/
 └── .gitignore
 ```
 
-Getting started
-- Add project-specific docs inside the `backend` and `frontend` folders.
-- Commit environment files to `.env.example` and keep secrets out of source control.
+## Getting started
+- Install backend dependencies from the backend requirements file.
+- Start the FastAPI app from the backend package.
+- Use the jobs dashboard route to inspect the current summary of discovered and analyzed opportunities.
 
-License
-- (Add license information here)
+## Next milestones
+- Company verification
+- Recruiter discovery
+- Email personalization
+- Auto-apply workflow
+- Analytics and final testing
